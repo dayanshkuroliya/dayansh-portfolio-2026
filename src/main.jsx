@@ -267,7 +267,58 @@ function App() {
           </div>
         </section>
 
-        <div className="mobile-footer">© 2026 Dayansh Kuroliya</div>
+        
+<div className="mobile-footer">
+
+  <a
+    href="/pdf22.pdf"
+    download="Dayansh_Kuroliya_Resume.pdf"
+    className="resume-btn mobile-resume-btn"
+  >
+    <Download size={17} />
+    Download Resume
+  </a>
+
+  <div className="mobile-social">
+    <small>Connect with me</small>
+
+    <div className="mobile-social-links">
+      <a
+        href="https://www.linkedin.com/in/dayansh-kuroliya-38105435a/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn"
+      >
+        <Linkedin size={20} />
+      </a>
+
+      <a
+        href="https://github.com/dayanshkuroliya"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub"
+      >
+        <Github size={20} />
+      </a>
+
+      <a
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=kuroliyadayansh@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Email"
+      >
+        <Mail size={20} />
+      </a>
+    </div>
+  </div>
+
+  <p>
+    © 2026 Dayansh Kuroliya<br />
+    All rights reserved.
+  </p>
+
+</div>
+
       </main>
     </div>
   );

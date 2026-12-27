@@ -178,5 +178,62 @@ main { margin-left:225px; }
   .two-col,.skills-grid,.project-grid,.cert-grid { grid-template-columns:1fr; }
   .contact-section { flex-direction:column; align-items:flex-start; }
   .contact-details { justify-content:flex-start; }
-  .mobile-footer { display:block; padding:20px; text-align:center; color:#68758a; font-size:11px; }
+  
+  /* Mobile footer with resume and social links */
+  .mobile-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding: 30px 20px 25px;
+    margin-bottom: 10px;
+    border-top: 1px solid #1c2a40;
+    text-align: center;
+  }
+
+  .mobile-footer .mobile-resume-btn {
+    display: flex;
+    width: 100%;
+    max-width: 280px;
+    padding: 13px 18px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid #6d42ff;
+    border-radius: 9px;
+    background: transparent;
+  }
+
+  .mobile-social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    color: #7f8ca4;
+  }
+
+  .mobile-social-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .mobile-social-links a {
+    color: #b5c0d2;
+    transition: color 0.2s ease;
+  }
+
+  .mobile-social-links a:hover {
+    color: #9478ff;
+  }
+
+  .mobile-footer p {
+    margin: 0;
+    color: #68758a;
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
 }
